@@ -1,0 +1,49 @@
+{
+  "name": "@reneturcios/port-doctor",
+  "version": "1.0.0",
+  "description": "Check whether local ports are free or taken, what common service usually owns them, and find the next free port. Zero dependencies.",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "port-doctor": "dist/cli.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/CloudCorpRecords/port-doctor.git"
+  },
+  "homepage": "https://github.com/CloudCorpRecords/port-doctor#readme",
+  "bugs": {
+    "url": "https://github.com/CloudCorpRecords/port-doctor/issues"
+  },
+  "keywords": [
+    "port",
+    "tcp",
+    "localhost",
+    "dev-server",
+    "cli",
+    "developer-tools",
+    "networking",
+    "diagnostics",
+    "claude-code",
+    "cursor"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "tsx --test test/*.test.ts",
+    "prepublishOnly": "npm run build && npm test"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "tsx": "^4",
+    "typescript": "^5"
+  }
+}
